@@ -29,7 +29,7 @@ def mashup():
     output_file = "result.mp3"
 
     # Call Program 1
-    call(["python", "102303141.py", singer, videos, duration, output_file])
+    call(["python", "102303140.py", singer, videos, duration, output_file])
 
     # Zip file
     zip_name = "mashup.zip"
@@ -43,7 +43,7 @@ def mashup():
 def send_email(to_email, filename):
     msg = EmailMessage()
     msg['Subject'] = "Your Mashup File"
-    msg['From'] = "dmalik_be23@thapar.com"
+    msg['From'] = "bmahajan_be23@thapar.com"
     msg['To'] = to_email
 
     msg.set_content("Attached is your mashup file.")
@@ -54,7 +54,7 @@ def send_email(to_email, filename):
                            subtype='zip', filename=filename)
 
     with smtplib.SMTP_SSL('smtp.gmail.com', 465) as smtp:
-        smtp.login("dmalik_be23@thapar.edu", "fkjollarkrxhvabu")
+        smtp.login("bmahajan_be23@thapar.edu", "fkjollarkrxhvabu")
         smtp.send_message(msg)
 
 if __name__ == '__main__':
