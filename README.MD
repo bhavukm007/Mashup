@@ -141,5 +141,4 @@ This project demonstrates practical implementation of:
 ## 👩‍💻 Developed By
 
 **Bhavuk Mahajan**  
-Roll Number: 102303140
-Course: Python Application Development
+
